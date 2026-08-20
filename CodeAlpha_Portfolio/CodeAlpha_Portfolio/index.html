@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website">
+  <title>Ambreen | Frontend Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#home" class="logo">Ambreen<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <nav id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">FRONTEND DEVELOPMENT</p>
+        <h1>Hello, I'm <span>Ambreen</span></h1>
+        <h2>Software Engineering Student & Frontend Developer</h2>
+        <p class="hero-text">
+          I create clean, responsive and user-friendly web experiences while
+          continuously improving my development skills.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="avatar">A</div>
+        <p>BS Software Engineering</p>
+        <small>Jinnah University for Women</small>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">ABOUT ME</p>
+        <h2>Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>
+            I am a Software Engineering student interested in frontend and web
+            development. I enjoy learning modern technologies and turning ideas
+            into practical web projects.
+          </p>
+          <p>
+            My goal is to build strong technical skills and contribute to
+            meaningful software solutions.
+          </p>
+        </div>
+        <div class="info-card">
+          <div><strong>Education</strong><span>BS Software Engineering</span></div>
+          <div><strong>Focus</strong><span>Frontend & Web Development</span></div>
+          <div><strong>Location</strong><span>Karachi, Pakistan</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt">
+      <div class="section-heading">
+        <p class="eyebrow">MY SKILLS</p>
+        <h2>Technologies I Work With</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card"><span>HTML5</span><div class="bar"><i style="width:90%"></i></div></div>
+        <div class="skill-card"><span>CSS3</span><div class="bar"><i style="width:85%"></i></div></div>
+        <div class="skill-card"><span>JavaScript</span><div class="bar"><i style="width:78%"></i></div></div>
+        <div class="skill-card"><span>React.js</span><div class="bar"><i style="width:72%"></i></div></div>
+        <div class="skill-card"><span>Node.js</span><div class="bar"><i style="width:65%"></i></div></div>
+        <div class="skill-card"><span>MongoDB / SQL</span><div class="bar"><i style="width:68%"></i></div></div>
+        <div class="skill-card"><span>Git & GitHub</span><div class="bar"><i style="width:70%"></i></div></div>
+        <div class="skill-card"><span>Python / C++</span><div class="bar"><i style="width:70%"></i></div></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">MY WORK</p>
+        <h2>Featured Projects</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-number">01</div>
+          <h3>AZURA by Areeba</h3>
+          <p>E-commerce project concept built with modern web technologies.</p>
+          <div class="tags"><span>MERN</span><span>React</span><span>MongoDB</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-number">02</div>
+          <h3>Image Gallery</h3>
+          <p>Responsive gallery with lightbox preview, navigation and smooth hover effects.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-number">03</div>
+          <h3>Calculator</h3>
+          <p>Responsive calculator with arithmetic operations, keyboard support and clear controls.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="resume" class="section alt">
+      <div class="section-heading">
+        <p class="eyebrow">RESUME</p>
+        <h2>Education & Experience</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span>2024 – Present</span>
+          <h3>BS Software Engineering</h3>
+          <p>Jinnah University for Women</p>
+        </div>
+        <div class="timeline-item">
+          <span>Teaching Experience</span>
+          <h3>Teaching Instructor</h3>
+          <p>Private school & home tuition experience.</p>
+        </div>
+        <div class="timeline-item">
+          <span>Certifications</span>
+          <h3>Online Learning</h3>
+          <p>Coursera, HP Life and UniAthena learning certificates.</p>
+        </div>
+      </div>
+      <a class="btn primary resume-btn" href="#contact">Request Resume</a>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="section-heading">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Let's Connect</h2>
+        <p>Interested in web development opportunities? Feel free to contact me.</p>
+      </div>
+      <div class="contact-grid">
+        <a href="mailto:your-email@example.com" class="contact-card">
+          <strong>Email</strong>
+          <span>your-email@example.com</span>
+        </a>
+        <div class="contact-card">
+          <strong>Location</strong>
+          <span>Karachi, Pakistan</span>
+        </div>
+        <a href="https://github.com/" target="_blank" rel="noopener" class="contact-card">
+          <strong>GitHub</strong>
+          <span>github.com</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Ambreen. Built for CodeAlpha Frontend Development Task 3.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
